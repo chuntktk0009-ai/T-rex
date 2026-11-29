@@ -1,0 +1,6 @@
+{
+  "name": "Dino Buddy",
+  "description": "Chú khủng long 3D đáng yêu luôn đồng hành và hiển thị nổi trên màn hình điện thoại của bạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

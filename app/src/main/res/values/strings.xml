@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Dino Buddy</string>
+    <string name="notification_channel_name">Thú cưng nổi Dino Buddy</string>
+    <string name="notification_channel_desc">Duy trì chú khủng long 3D hiển thị nổi trên màn hình</string>
+    <string name="notification_title">Dino Buddy đang vui chơi</string>
+    <string name="notification_action_show">Hiện Dino</string>
+    <string name="notification_action_hide">Ẩn Dino</string>
+    <string name="notification_action_stop">Tắt hẳn</string>
+</resources>
